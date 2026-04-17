@@ -1,16 +1,54 @@
-## Hi there 👋
+# Antoine Gueguen — Développeur Web Freelance
 
-<!--
-**antoine-gueguen/antoine-gueguen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  Développeur web freelance basé à Paris, disponible en remote partout en
+  France.
+  Diplômé Bac+5 EPITECH Paris (Expert en Technologies de l'Information, promo
+  2025).
 
-Here are some ideas to get you started:
+  **Portfolio** → [antoine-gueguen.com](https://antoine-gueguen.com)
+  **Contact** → antoine.gueguen@epitech.eu
+  **LinkedIn** →
+  [linkedin.com/in/antoine-gueguen](https://www.linkedin.com/in/antoine-gueguen)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  ---
+
+  ## Stack
+
+  **Frontend** — React, Next.js, TypeScript, Tailwind CSS, JavaScript
+  **Backend** — Go, Java, Node.js, PostgreSQL
+  **CMS** — WordPress
+  **Infra** — Vercel, Docker, CI/CD
+
+  ---
+
+  ## Ce que je fais
+
+  Création de sites web sur-mesure pour des professionnels partout en France :
+  restaurants, médecins, avocats, artisans, TPE/PME.
+
+  - Sites vitrine clé en main
+  - E-commerce
+  - Applications web sur-mesure
+  - Refonte de sites existants
+  - Optimisation SEO
+
+  Tout en remote — de la maquette à la mise en ligne.
+
+  ---
+
+  ## Expérience
+
+  | Période | Poste | Entreprise |
+  |---|---|---|
+  | 2021–2023 | Développeur Web | Prium Solutions, Paris |
+  | 2023–2024 | Échange universitaire | Université Laval, Québec |
+  | 2024–2025 | Développeur Full-Stack | Hublead, Paris |
+  | Mars 2025 | Développeur Full-Stack | Resiliant, Neuilly-sur-Seine |
+  | Aujourd'hui | Freelance | Antoine Gueguen Développeur Web |
+
+  ---
+
+  ## Contact
+
+  Tu as un projet web ? [Contacte-moi](https://antoine-gueguen.com) pour un
+  devis gratuit sous 48h.
