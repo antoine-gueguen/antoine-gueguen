@@ -50,4 +50,4 @@
 
   ## Contact  
 
-  Tu as un projet web ? [Contacte-moi](https://antoine-gueguen.com) pour un devis gratuit sous 48h.
+  Tu as un projet web ? [Contacte-moi](https://antoine-gueguen.com#contact) pour un devis gratuit sous 48h.
