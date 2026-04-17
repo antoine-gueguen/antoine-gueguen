@@ -5,7 +5,7 @@
   Diplômé Bac+5 EPITECH Paris (Expert en Technologies de l'Information, promo
   2025).
 
-  **Portfolio** → [antoine-gueguen.com](https://antoine-gueguen.com)
+  **Portfolio** → [antoine-gueguen.com](https://antoine-gueguen.com)\n
   **Contact** → antoine.gueguen@epitech.eu
   **LinkedIn** →
   [linkedin.com/in/antoine-gueguen](https://www.linkedin.com/in/antoine-gueguen)
