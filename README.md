@@ -16,7 +16,7 @@
 
   **Frontend** — React, Next.js, TypeScript, Tailwind CSS, JavaScript  
   **Backend** — Go, Java, Node.js, PostgreSQL  
-  **CMS** — WordPress  
+  **CMS** — WordPress, Shopify  
   **Infra** — Vercel, Docker, CI/CD  
 
   ---  
